@@ -36,7 +36,7 @@ The Arduino Uno uses a 10-bit analog-to-digital converter (ADC) to measure the v
 
 ## Reflect
 1. What is the lowest and highest values you observe?
-    > your answer
+    > 410, 278
 
 2. Do some research. Why does `analogRead()` return values from 0 - 1023 instead of 0 - 255?
 
